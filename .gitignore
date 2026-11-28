@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+build*/
+unpacked/
+*.ins.pkl
+# external input, download it yourself (see README)
+FirmwareUtils.java
+# camera files can contain the body serial number
+*.NEF
+*.nef
+*.JPG
+*.jpg
